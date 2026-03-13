@@ -15,6 +15,7 @@ function App() {
       <h2>I am a {course}</h2>
       <h4>I am {age} years old</h4>
       <p>Year 2026</p>
+      <Profile />
     </>
   )
 }
